@@ -187,6 +187,8 @@ MioKit 支持主题模式、主题色、开机启动、全局快捷键、搜索�
 - [使用场景](docs/guide/workflows.md)：项目开工、软件专属工具和鼠标操作示例。
 - [浏览 MioKit 插件](https://www.tinyisle.cn/plugins)：查看可用插件及其安装信息。
 
+- [开发预览：Lua 脚本与桌面宿主 MCP](docs/README.md#开发预览)（仅当所用构建已显示对应入口）。
+
 需要完整文档索引时，请查看[文档总览](docs/README.md)。
 
 ## 帮助与社区
