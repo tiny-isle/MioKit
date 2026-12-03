@@ -4,7 +4,8 @@
 
 | 想做什么 | 阅读教程 |
 | --- | --- |
-| 理解节点，把功能绑定到不同入口 | [节点与动作配置](guide/actions.md) |
+| 用拼音、别名或命令查找内容 | [搜索框](guide/search.md) |
+| 使用结果的附加动作，把节点绑定到其他入口 | [节点与 Action](guide/actions.md) |
 | 按分类整理应用、文档和文件夹 | [启动窗](guide/launcher.md) |
 | 呼出格子面板，随当前软件显示动作 | [主面板](guide/main-panel.md) |
 | 按住鼠标按钮选择动作 | [轮盘](guide/radial-menu.md) |
@@ -55,6 +56,8 @@ MioKit 可从 Microsoft Store 下载并安装：
 | 鼠标手势 | 按住侧键 X1 绘制后松开；首次先绑定动作 |
 
 ## 日常搜索与执行
+
+键盘操作、文件夹示例和作用域的完整步骤见[搜索框教程](guide/search.md)，结果操作见[节点与 Action](guide/actions.md#在搜索结果上使用-action)。
 
 按 `Alt + Space` 呼出搜索框，输入应用、文件或功能名称，选择结果后按 `Enter` 执行。支持拼音、首字母、中英文混合及别名匹配；具体文件搜索范围由已启用的功能或插件决定。
 

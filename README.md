@@ -12,7 +12,7 @@
   <a href="https://apps.microsoft.com/detail/9n64fzj6nsk3">下载安装</a> ·
   <a href="https://www.tinyisle.cn/">官方网站</a> ·
   <a href="https://www.tinyisle.cn/plugins">浏览插件</a> ·
-  <a href="docs/user-guide.md">用户指南</a> ·
+  <a href="docs/README.md">用户手册</a> ·
   <a href="https://github.com/tiny-isle/MioKit/issues">问题反馈</a>
 </p>
 
@@ -178,10 +178,11 @@ MioKit 支持主题模式、主题色、开机启动、全局快捷键、搜索�
 
 ## 文档
 
-- [用户指南](docs/user-guide.md)：安装、首次启动、搜索操作、配置入口和插件安装。
+- [手册目录](docs/README.md)：按任务查找教程，或从[安装与快速开始](docs/user-guide.md)入门。
+- [搜索框](docs/guide/search.md)：拼音、别名、键盘交互与搜索命令。
 - [功能介绍](docs/features.md)：浏览搜索、启动窗、主面板、轮盘、手势和插件能力。
 - [详细功能资料](docs/product/README.md)：按功能整理的完整说明、配置项与场景，可供网站与帮助页面复用。
-- [节点与动作配置](docs/guide/actions.md)：绑定节点、按应用切换与保存方式。
+- [节点与 Action](docs/guide/actions.md)：理解默认与附加动作，把同一个节点绑定到不同入口。
 - 功能教程：[启动窗](docs/guide/launcher.md) · [主面板](docs/guide/main-panel.md) · [轮盘](docs/guide/radial-menu.md) · [鼠标手势](docs/guide/mouse-gestures.md) · [拖拽](docs/guide/drag-and-drop.md) · [快速启动](docs/guide/quick-launch.md)。
 - [使用场景](docs/guide/workflows.md)：项目开工、软件专属工具和鼠标操作示例。
 - [浏览 MioKit 插件](https://www.tinyisle.cn/plugins)：查看可用插件及其安装信息。
