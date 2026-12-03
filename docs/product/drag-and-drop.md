@@ -38,7 +38,7 @@ order: 90
 
 同一个目录节点可以分别放进启动窗、主面板与轮盘。无需为了每个入口重复手动收录路径。
 
-![节点面板](../../assets/images/node-palette-drag.png)
+![节点面板的名称搜索、分类切换和刷新](../../assets/images/manual/node-palette-controls.webp)
 
 ## 已有节点的目标矩阵
 

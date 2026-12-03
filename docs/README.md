@@ -29,8 +29,8 @@
 | [主面板](guide/main-panel.md) | 全局与应用区、动作页、中键组合、格子布局 |
 | [轮盘](guide/radial-menu.md) | 按住拖动触发、扇区绑定、多圈布局、子轮盘 |
 | [鼠标手势](guide/mouse-gestures.md) | 轨迹绑定、停顿候选、修饰键、自定义录制、识别测试 |
-| [拖拽与节点面板](guide/drag-and-drop.md) | 节点拖入、本地文件批量导入、各目标的区别 |
-| [快速启动](guide/quick-launch.md) | 启动项编辑、别名、启动组合、扫描目录与过滤 |
+| [拖拽与节点面板](guide/drag-and-drop.md) | 节点来源与分类、拖放接收矩阵、重复与部分成功 |
+| [快速启动库](guide/quick-launch.md) | 应用与系统扫描、自定义启动项和组合、扫描目录与过滤 |
 | [使用场景](guide/workflows.md) | 项目开工、应用专属工具、关联程序、轮盘与手势分工 |
 
 ### 遇到问题时

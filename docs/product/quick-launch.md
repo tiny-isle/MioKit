@@ -52,7 +52,7 @@ order: 100
 
 新建项的参数和工作目录默认留空，管理员运行、固定首页和忽略搜索默认关闭。参数含义由被启动的程序决定；保存前按该程序实际需要填写。
 
-![自定义文件启动表单](../../assets/images/custom-launch.png)
+![自定义文件启动表单](../../assets/images/manual/quick-launch-file-form.webp)
 
 ## 修改路径、测试与删除
 
@@ -80,7 +80,7 @@ order: 100
 
 成员被删除时，列表会显示失效数量，编辑窗口标注 **已失效**；先移除或替换失效成员才能继续。保存后再次启动验证。
 
-![启动组合两步编辑](../../assets/images/launch-group.png)
+![启动组合第一步成员选择，原有条目名称和路径已遮挡](../../assets/images/manual/quick-launch-group-picker.webp)
 
 ## 自定义扫描目录的实际范围
 
