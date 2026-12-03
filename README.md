@@ -159,7 +159,7 @@ MioKit 把应用、文件、文件夹、系统入口和插件功能整理成可�
 
 ![MioKit 插件管理](assets/images/plugin-index.png)
 
-[浏览插件](https://www.tinyisle.cn/plugins) · [插件管理和扩展教程](docs/guide/plugins.md)
+[浏览插件](https://www.tinyisle.cn/plugins) · [插件管理和扩展教程](docs/guide/plugins.md) · [快速输入与待办清单示例](docs/guide/plugin-workflows.md)
 
 ### 设置与个性化
 
