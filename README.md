@@ -1,12 +1,21 @@
-# MioKit
+<a name="miokit"></a>
+<h1 align="center">MioKit</h1>
 
-用键盘找到要用的东西，用鼠标把常用动作放在手边。MioKit 是 Windows 上的效率工作台。它把应用、文件、文件夹和插件功能组织成可复用的节点。同一个项目目录可以从搜索框打开，也可以放进启动窗或绑定到主面板，不必在每个入口重新添加。
+<p align="center"><strong>把常用应用、文件和动作放在手边。</strong></p>
 
-[从 Microsoft Store 安装](https://apps.microsoft.com/detail/9n64fzj6nsk3) · [用户手册](docs/README.md) · [官网](https://www.tinyisle.cn/) · [浏览插件](https://www.tinyisle.cn/plugins) · [问题反馈](https://github.com/tiny-isle/MioKit/issues)
+<p align="center">
+  <strong><a href="https://apps.microsoft.com/detail/9n64fzj6nsk3">从 Microsoft Store 安装</a></strong> ·
+  <a href="docs/README.md">用户手册</a> ·
+  <a href="https://www.tinyisle.cn/">官方网站</a>
+</p>
 
-[![深色毛玻璃搜索框首页，固定节点区显示「示例工作区」](assets/images/manual/search-home.webp)](docs/guide/search.md)
+<p align="center">
+  <a href="docs/guide/launcher.md"><img src="assets/images/readme/launcher-dark.webp" width="100%" alt="深色毛玻璃启动窗。日常工作分类里有项目目录、会议纪要，以及 Microsoft Edge、Word、Excel 等常用应用"></a>
+</p>
 
-*搜索框首页，固定了一个示例目录。截图来自 Windows Debug 版的独立演示，开启了深色模式和毛玻璃。*
+<p align="center"><em>日常工作分类，把项目资料与常用应用放在一起。Windows 开发版实拍，深色毛玻璃，独立演示数据。</em></p>
+
+MioKit 是 Windows 上的效率工作台。应用、文件、文件夹和插件功能都可以作为节点复用。同一个项目目录可以用键盘搜到，也可以放进启动窗，或留在鼠标中键呼出的主面板里。
 
 ## 快速开始
 
@@ -32,9 +41,11 @@
 - **把项目入口放在一起**。在[启动窗](docs/guide/launcher.md)的分类里集中放编辑器、项目目录和文档。若每天都要打开同一批内容，可以用[启动组合](docs/guide/quick-launch.md)一起发起。
 - **把高频动作放在鼠标旁**。用[主面板](docs/guide/main-panel.md)的全局区保留共用工具，下方还可按当前软件显示专属动作。想在指针旁选择，或用一笔轨迹执行，就先配置[轮盘](docs/guide/radial-menu.md)或[鼠标手势](docs/guide/mouse-gestures.md)。
 
-<a href="docs/guide/main-panel.md"><img src="assets/images/manual/main-panel-runtime.webp" width="320" alt="深色毛玻璃主面板，上方是全局格子，下方通用页显示同一个示例工作区目录"></a>
+<p align="center">
+  <a href="docs/guide/main-panel.md"><img src="assets/images/readme/main-panel-dark.webp" width="300" alt="深色毛玻璃主面板。上方常用区有项目目录、会议纪要和办公应用，下方是 Microsoft Edge 场景的发布页"></a>
+</p>
 
-*同一个示例目录出现在主面板下方的通用页。截图来自同一次 Windows Debug 演示。*
+<p align="center"><em>主面板上方保留项目目录和会议纪要，下方随当前应用切换。这里显示 Microsoft Edge 对应的「发布」动作页，来自同批开发版实拍。</em></p>
 
 ## 文档
 
@@ -42,9 +53,9 @@
 <a name="设置与个性化"></a>
 
 - [用户手册](docs/README.md) · [使用场景](docs/guide/workflows.md) · [功能索引](docs/features.md) · [产品功能资料](docs/product/README.md)
-- [拖拽与节点面板](docs/guide/drag-and-drop.md) · [插件管理](docs/guide/plugins.md) · [外观与毛玻璃](docs/guide/appearance.md)
+- [拖拽与节点面板](docs/guide/drag-and-drop.md) · [插件管理](docs/guide/plugins.md) · [浏览插件](https://www.tinyisle.cn/plugins) · [外观与毛玻璃](docs/guide/appearance.md)
 - [开发预览：Lua 脚本与桌面宿主 MCP](docs/README.md#开发预览)（仅适用于已显示相应入口的构建）
 
 ## 帮助与社区
 
-[报告问题](https://github.com/tiny-isle/MioKit/issues/new?template=bug_report.md) · [提出建议](https://github.com/tiny-isle/MioKit/issues/new?template=feature_request.md) · [贡献指南](docs/contributing.md) · [插件开发 CodeAgent](https://github.com/tiny-isle/MioKit.CodeAgent)
+[问题列表](https://github.com/tiny-isle/MioKit/issues) · [报告问题](https://github.com/tiny-isle/MioKit/issues/new?template=bug_report.md) · [提出建议](https://github.com/tiny-isle/MioKit/issues/new?template=feature_request.md) · [贡献指南](docs/contributing.md) · [插件开发 CodeAgent](https://github.com/tiny-isle/MioKit.CodeAgent)
