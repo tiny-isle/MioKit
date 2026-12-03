@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="docs/guide/launcher.md"><img src="assets/images/readme/launcher-dark.webp" width="100%" alt="深色毛玻璃启动窗。日常工作分类里有项目目录、会议纪要，以及 Microsoft Edge、Word、Excel 等常用应用"></a>
+  <a href="docs/guide/search.md"><img src="assets/images/readme/search-home-dark.webp" width="100%" alt="深色毛玻璃搜索框首页，未输入关键词。上方「固定节点」展示多款常用应用，下方「最近使用」展示应用入口"></a>
 </p>
 
-<p align="center"><em>日常工作分类，把项目资料与常用应用放在一起。Windows 开发版实拍，深色毛玻璃，独立演示数据。</em></p>
+<p align="center"><em>未输入关键词时，搜索框首页同时显示「固定节点」和「最近使用」。图为官网素材库于 2026 年 12 月 2 日归档的 Windows 客户端实拍。</em></p>
 
 MioKit 是 Windows 上的效率工作台。应用、文件、文件夹和插件功能都可以作为节点复用。同一个项目目录可以用键盘搜到，也可以放进启动窗，或留在鼠标中键呼出的主面板里。
 
@@ -42,10 +42,16 @@ MioKit 是 Windows 上的效率工作台。应用、文件、文件夹和插件�
 - **把高频动作放在鼠标旁**。用[主面板](docs/guide/main-panel.md)的全局区保留共用工具，下方还可按当前软件显示专属动作。想在指针旁选择，或用一笔轨迹执行，就先配置[轮盘](docs/guide/radial-menu.md)或[鼠标手势](docs/guide/mouse-gestures.md)。
 
 <p align="center">
+  <a href="docs/guide/launcher.md"><img src="assets/images/readme/launcher-dark.webp" width="100%" alt="深色毛玻璃启动窗。日常工作分类里有项目目录、会议纪要，以及 Microsoft Edge、Word、Excel 等常用应用"></a>
+</p>
+
+<p align="center"><em>日常工作分类，把项目资料与常用应用放在一起。Windows 开发版实拍，深色毛玻璃，独立演示数据。</em></p>
+
+<p align="center">
   <a href="docs/guide/main-panel.md"><img src="assets/images/readme/main-panel-dark.webp" width="300" alt="深色毛玻璃主面板。上方常用区有项目目录、会议纪要和办公应用，下方是 Microsoft Edge 场景的发布页"></a>
 </p>
 
-<p align="center"><em>主面板上方保留项目目录和会议纪要，下方随当前应用切换。这里显示 Microsoft Edge 对应的「发布」动作页，来自同批开发版实拍。</em></p>
+<p align="center"><em>主面板上方保留项目目录和会议纪要，下方随当前应用切换。这里显示 Microsoft Edge 对应的「发布」动作页，与上方启动窗为同批开发版实拍。</em></p>
 
 ## 文档
 
