@@ -159,11 +159,11 @@ MioKit 把应用、文件、文件夹、系统入口和插件功能整理成可�
 
 ![MioKit 插件管理](assets/images/plugin-index.png)
 
-[浏览插件](https://www.tinyisle.cn/plugins) · [查看插件安装说明](docs/user-guide.md#插件)
+[浏览插件](https://www.tinyisle.cn/plugins) · [插件管理和扩展教程](docs/guide/plugins.md)
 
 ### 设置与个性化
 
-MioKit 支持主题模式、主题色、开机启动、全局快捷键、搜索结果管理和插件管理等设置。完整功能说明请查看[功能介绍](docs/features.md)。
+MioKit 支持主题模式、主题色、开机启动、全局快捷键、搜索结果管理和插件管理等设置。外观设置见[明暗、色板与毛玻璃教程](docs/guide/appearance.md)，其他设置见[功能介绍](docs/features.md)。
 
 ## 可以怎样用？
 
