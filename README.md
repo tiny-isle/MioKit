@@ -1,30 +1,26 @@
 <a name="miokit"></a>
 <h1 align="center">MioKit</h1>
 
-<p align="center"><strong>在 Windows 上用键盘找应用和项目目录，用鼠标调用常用动作。</strong></p>
+<p align="center">在 Windows 上按 <kbd>Alt</kbd> + <kbd>Space</kbd>，找应用和已收录的文件夹。</p>
+
+<p align="center"><strong><a href="docs/README.md#第一次使用从这里开始">跟着手册试一次搜索</a></strong></p>
 
 <p align="center">
-  <strong><a href="https://apps.microsoft.com/detail/9n64fzj6nsk3">从 Microsoft Store 安装</a></strong> ·
-  <a href="docs/README.md">用户手册</a> ·
-  <a href="https://www.tinyisle.cn/">官方网站</a>
+  <a href="docs/guide/search.md#第一次搜索打开记事本"><img src="assets/images/readme/search-home-dark.webp" width="100%" alt="MioKit 搜索框整窗实拍。输入框为空，下方是固定节点和最近使用。"></a>
 </p>
 
-<p align="center">
-  <a href="docs/guide/search.md"><img src="assets/images/readme/search-home-dark.webp" width="100%" alt="完整的 MioKit 深色毛玻璃搜索窗。未输入关键词，固定节点和最近使用显示不同的演示项目。"></a>
-</p>
+<p align="center"><em>搜索框还没输入关键词。图里是开发版的固定节点和最近使用示例。</em></p>
 
-<p align="center"><em>打开搜索框就能看到固定节点和最近使用。Windows 开发版整窗实拍，使用演示数据。</em></p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9n64fzj6nsk3">从 Microsoft Store 安装</a> · <a href="https://www.tinyisle.cn/">官方网站</a></p>
 
 <a name="为什么使用-miokit"></a>
 <a name="可以怎样用"></a>
 
 ## 一个项目目录，只收录一次
 
-1. **收录并找到它。** 把「项目目录」加入[自定义启动](docs/guide/quick-launch.md#添加文件或文件夹)。以后按 `Alt + Space` 输入目录名，找到已收录的那一项。
-2. **决定这一次要做什么。** 选中结果按 `Enter` 打开目录。如果只要它的路径，则单按 `Alt`，选 **复制路径**，再把路径粘贴到需要的位置。
-3. **给常用目录留个入口。** 把同一个目录节点拖进启动窗的「日常工作」分类，或者绑定到主面板的格子、轮盘的扇区或一条鼠标手势。下次用顺手的入口打开它，不必重新添加目录。
+把常用的项目目录[加入搜索](docs/guide/search.md#找到同一个文件夹)，以后输目录名，按 `Enter` 就能打开。要把地址发给同事，可以对这条结果单按 `Alt`，选[复制路径](docs/guide/search.md#复制文件夹的路径)。
 
-复用的是**目录节点**。在搜索菜单临时选过的 **复制路径** 是针对这条结果的附加操作，不会跟着节点变成其他入口的默认动作。[节点与 Action](docs/guide/actions.md)
+下次想少打几个字，可以[固定到搜索首页](docs/guide/actions.md#把常用节点固定到首页或设快捷键)。如果想和编辑器、会议纪要一起用，就把同一个入口[放进启动窗的分类](docs/guide/launcher.md#把刚找到的文件夹放进启动窗)。点分类里的文件夹图标，打开的是原目录。
 
 ## 功能一览
 
@@ -81,9 +77,7 @@
 
 <a name="默认呼出方式"></a>
 
-1. 从 [Microsoft Store](https://apps.microsoft.com/detail/9n64fzj6nsk3) 安装 MioKit，按提示完成[首次启动](docs/user-guide.md#首次启动)。
-2. 按 `Alt + Space` 搜索「记事本」，选中结果按 `Enter` 打开。
-3. 按 `Ctrl + Space` 打开启动窗，或按鼠标中键打开主面板。先整理一个常用入口，再试需要提前绑定的轮盘和手势。已改过按键时，以本机配置为准。
+刚安装好，先按[首次启动说明](docs/user-guide.md#首次启动)完成设置。随后从[打开记事本](docs/guide/search.md#第一次搜索打开记事本)练起。如果按键没有反应，去[查看本机的呼出快捷键](docs/guide/search.md#呼出选择和返回)。
 
 想照着一个场景搭配几个入口，可看[使用场景](docs/guide/workflows.md)。
 
