@@ -23,23 +23,18 @@
 <a name="用键盘找到下一步"></a>
 <a name="快速开始"></a>
 <a name="默认呼出方式"></a>
-
-## 习惯用键盘
-
-**想打开一个应用或文件夹？** 按 `Alt + Space` 打开[搜索框](docs/guide/search.md)，输入名称，选中后按 `Enter`。刚装好可以先试[打开记事本](docs/guide/search.md#第一次搜索打开记事本)。搜不到自己的项目目录，就先[把它加到快速启动](docs/guide/quick-launch.md#添加文件或文件夹)。
-
-同一条搜索结果，按 `Enter` 是打开；如果只想把文件夹的地址发给同事，选中结果后按 `Alt`，点[复制路径](docs/guide/search.md#复制文件夹的路径)。常用目录还可以[固定到搜索首页或设快捷键](docs/guide/actions.md#把常用节点固定到首页或设快捷键)。
-
 <a name="启动窗按项目和用途收纳"></a>
 <a name="给每个项目一个地方"></a>
 <a name="便捷拖拽找到一次放到需要的位置"></a>
 <a name="按项目摆好应用和资料"></a>
 
-**每天都要打开同一组东西？** 按 `Ctrl + Space` 呼出[启动窗](docs/guide/launcher.md)，把项目目录、编辑器和文档放在一个分类里，到用时点图标。已收录的入口可以[从节点面板拖进去](docs/guide/drag-and-drop.md)，新文件也可以直接从资源管理器拖入。
+## 习惯用键盘
 
-<p align="center">
-  <a href="docs/guide/launcher.md"><img src="assets/images/readme/launcher-dark.webp" width="720" alt="完整的深色毛玻璃启动窗。左侧是分类，日常工作分类中有项目目录、会议纪要和常用应用。"></a>
-</p>
+**想打开今天的项目目录？** 按 `Alt + Space`，输几个字，按 `Enter` 打开。要把地址发给同事，选中结果后按 `Alt`，选「复制路径」。
+
+每天都要开的目录、编辑器和文档，可以一起放进[启动窗](docs/guide/launcher.md)的一个分类。
+
+[试一次搜索和复制路径 →](docs/guide/search.md#找到同一个文件夹)
 
 <a name="主面板跟随当前软件切换动作"></a>
 <a name="把动作放到鼠标旁"></a>
@@ -49,28 +44,23 @@
 
 ## 习惯用鼠标
 
-不用先把手移到键盘上。在当前窗口里，想点一个图标、朝一个方向选，还是直接划一下，分别用这三个入口：
+**正在浏览器里，想打开同一个项目目录？** 按一下中键，在主面板点文件夹。常用入口可以一直显示，也可以给不同应用各放一组。
 
-- **按一下中键：** 打开[主面板](docs/guide/main-panel.md)，点你要用的动作。上方可以放一直要用的工具，下方随当前应用切换，比如只在浏览器里显示发布清单。
-- **按住右键拖动：** 呼出[轮盘](docs/guide/radial-menu.md)，指向已绑定的扇区再松手。想在指针旁挑一个常用动作，可以用它。
-- **按住侧键 X1 划一下：** 用[鼠标手势](docs/guide/mouse-gestures.md)执行事先绑定的动作。比如把「向上划」设成打开项目目录，熟悉后就不用再看菜单。
+喜欢按方向选，就按住右键拖出[轮盘](docs/guide/radial-menu.md)。想划一下直接执行，就把它绑到[鼠标手势](docs/guide/mouse-gestures.md)。
 
-以上是默认触发方式，轮盘和手势要先绑定动作。第一次用鼠标入口，我建议先试[主面板：放一个常用文件夹](docs/guide/main-panel.md#第一次配置)。
-
-<p align="center">
-  <a href="docs/guide/main-panel.md"><img src="assets/images/readme/main-panel-dark.webp" width="300" alt="完整的深色毛玻璃主面板。上方是常用区，下方是 Microsoft Edge 对应的发布页。"></a>
-</p>
+[给主面板加一个常用文件夹 →](docs/guide/main-panel.md#第一次配置)
 
 <a name="插件扩展"></a>
 <a name="设置与个性化"></a>
 <a name="按需添加工具调整外观"></a>
 <a name="开发预览"></a>
+<a name="文档"></a>
 
-## 文档
+## 继续阅读
 
-- [用户手册](docs/README.md) · [首次启动](docs/user-guide.md#首次启动) · [键盘和鼠标搭配使用](docs/guide/workflows.md)
-- [功能索引](docs/features.md) · [产品功能资料](docs/product/README.md) · [外观与毛玻璃](docs/guide/appearance.md)
-- [插件管理](docs/guide/plugins.md) · [快速输入与待办](docs/guide/plugin-workflows.md) · [用脚本重复执行常用操作](docs/guide/lua-scripts.md) · [让本机 AI 客户端连接 MioKit](docs/guide/desktop-host-mcp.md)
+- **刚装好：** [首次启动](docs/user-guide.md#首次启动) · [用户手册](docs/README.md)
+- **想按自己的习惯布置：** [功能索引](docs/features.md) · [键盘和鼠标搭配使用](docs/guide/workflows.md) · [外观与毛玻璃](docs/guide/appearance.md)
+- **想接入更多工具：** [插件](docs/guide/plugins.md) · [脚本](docs/guide/lua-scripts.md) · [本机 AI 连接（MCP）](docs/guide/desktop-host-mcp.md)
 
 ## 帮助与社区
 
