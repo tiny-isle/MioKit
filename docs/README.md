@@ -20,20 +20,17 @@
 
 ### 功能使用教程
 
-| 教程 | 内容 |
-| --- | --- |
-| [搜索框](guide/search.md) | 拼音与别名、首页、键盘交互、专用搜索范围 |
-| [节点与 Action](guide/actions.md) | 默认与附加动作、节点复用、应用专属配置、保存与撤销 |
-| [启动窗](guide/launcher.md) | 分类收纳、节点和文件拖入、图标整理、窗口设置 |
-| [主面板](guide/main-panel.md) | 全局与应用区、动作页、中键组合、格子布局 |
-| [轮盘](guide/radial-menu.md) | 按住拖动触发、扇区绑定、多圈布局、子轮盘 |
-| [鼠标手势](guide/mouse-gestures.md) | 轨迹绑定、停顿候选、修饰键、自定义录制、识别测试 |
-| [拖拽与节点面板](guide/drag-and-drop.md) | 节点来源与分类、拖放接收矩阵、重复与部分成功 |
-| [快速启动库](guide/quick-launch.md) | 应用与系统扫描、自定义启动项和组合、扫描目录与过滤 |
-| [插件管理和扩展](guide/plugins.md) | 安装来源、启停与更新、搜索和节点入口、附加操作的来源 |
-| [插件使用示例](guide/plugin-workflows.md) | 在空白编辑器试快速输入，把待办任务组放到桌面 |
-| [外观与毛玻璃](guide/appearance.md) | 明暗和色板、统一背景模糊、旧版入口和回退 |
-| [使用场景](guide/workflows.md) | 项目开工、应用专属工具、关联程序、轮盘与手势分工 |
+**搜索与启动。** 从[第一次搜索](guide/search.md#第一次搜索打开记事本)开始。要取地址，试[复制路径](guide/search.md#复制文件夹的路径)；要一起打开文档和目录，建一个[启动组合](guide/quick-launch.md#创建启动组合)。喜欢把资料摆在一起、用哪项点哪项，就[建一个启动窗分类](guide/launcher.md#把刚找到的文件夹放进启动窗)。
+
+**键盘和鼠标。** 只有一项天天用，可以[给它配一个快捷键](guide/actions.md#把常用节点固定到首页或设快捷键)。用鼠标时，想看文字再点，选[主面板](guide/main-panel.md#第一次配置)；想在指针旁挑方向，选[轮盘](guide/radial-menu.md#第一次配置)；能记住轨迹，再试[手势](guide/mouse-gestures.md#第一次配置)。已有入口可用[节点面板拖入](guide/drag-and-drop.md#用节点面板便捷拖拽)。
+
+**自动化与 AI。** 托盘里有「脚本设置」时，可以[写一段 Lua 并从搜索运行](guide/lua-scripts.md)。需要同一台电脑上的客户端连接 MioKit，先[核对 MCP 服务和可用工具](guide/desktop-host-mcp.md)。
+
+**插件与结果操作。** [安装表达式计算](guide/plugins.md#安装表达式计算)后试算一道题；要看插件如何给搜索结果添加操作，试着[把一个待办任务组放在桌面](guide/plugin-workflows.md#待办清单把一个任务组留在桌面)。
+
+**外观与布局。** 想改窗口明暗、色板或背景模糊，去[外观设置](guide/appearance.md)。想改变一屏容纳的操作数量，去[主面板布局](guide/main-panel.md#调整布局与呼出行为)或[轮盘圈层](guide/radial-menu.md#圈层和布局)。
+
+想看几种入口怎么搭配，可以按[使用场景](guide/workflows.md)选一个例子。
 
 ### 开发预览
 
