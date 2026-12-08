@@ -4,15 +4,13 @@
 
 ## 先选择适合的入口
 
-| 手头要做的事 | 从哪里开始 |
-| --- | --- |
-| 临时打开一个应用，或者找出一个已收录文件夹的路径 | [搜索框](guide/search.md#第一次搜索打开记事本) |
-| 每天用同一批项目资料，想放在一起 | [启动窗](guide/launcher.md#把刚找到的文件夹放进启动窗) |
-| 在浏览器和编辑器之间切换时，想用各自的常用操作 | [主面板](guide/main-panel.md#全局区与应用区) |
-| 手已经放在鼠标上，想在指针旁选操作 | [轮盘](guide/radial-menu.md#第一次配置) |
-| 已经记住某个操作的轨迹，想直接画出来 | [鼠标手势](guide/mouse-gestures.md#第一次配置) |
+- **找东西，或对结果做操作。** [打开一个应用](guide/search.md#第一次搜索打开记事本)、[复制文件夹路径](guide/search.md#复制文件夹的路径)，或[一次打开一组资料](guide/quick-launch.md#创建启动组合)。
+- **把入口放到手边。** [在启动窗建分类](guide/launcher.md#创建分类)，或用[主面板格子](guide/main-panel.md#第一次配置)、[轮盘扇区](guide/radial-menu.md#第一次配置)、[手势轨迹](guide/mouse-gestures.md#第一次配置)调用已绑定的动作。
+- **自动化与 AI。** 本机有对应设置时，可以[保存并运行 Lua 脚本](guide/lua-scripts.md#新建并保存脚本)，或[检查本机客户端能发现哪些工具](guide/desktop-host-mcp.md#在本地客户端检查工具发现)。
+- **扩展工具。** [安装表达式计算](guide/plugins.md#安装表达式计算)，或看插件如何[为待办组提供小窗操作](guide/plugin-workflows.md#待办清单把一个任务组留在桌面)。
+- **调整外观和布局。** [切换窗口毛玻璃](guide/appearance.md#比较毛玻璃开关前后)，或[调整主面板格子布局](guide/main-panel.md#调整布局与呼出行为)。
 
-[比较入口与默认按键](product/overview.md) · [看一个完整的使用场景](guide/workflows.md)
+若还在犹豫单独点选还是成组启动，可看[每天打开同一个项目](guide/workflows.md#场景一每天打开同一个项目)。
 
 ## 全局搜索与快速执行
 
@@ -36,7 +34,7 @@
 
 ## 节点面板与便捷拖拽
 
-[拖拽与节点面板](guide/drag-and-drop.md)说明从哪里找已有节点，以及各入口接受哪些节点或本地路径。
+[复用面板里的已有节点](guide/drag-and-drop.md#用节点面板便捷拖拽) · [拖入资源管理器里的新文件](guide/drag-and-drop.md#从资源管理器拖入本地内容) · [按目标位置查支持范围](product/drag-and-drop.md#本地内容的目标矩阵)
 
 ## 快速启动与启动组合
 
