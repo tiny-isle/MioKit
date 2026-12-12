@@ -33,8 +33,8 @@
 | --- | --- |
 | 怎么换主题、改按键、设置开机自启动或全屏免打扰？ | [设置与个性化](personalization.md) |
 | 新旧版安装按钮有何区别？怎么更新、停用、卸载？ | [插件安装与使用](plugins.md) |
+| 怎么给脚本设快捷键，或从搜索框运行它？ | [Lua 脚本](../guide/lua-scripts.md) |
+| 怎么连接本机 AI 客户端，确认它能看到哪些工具？ | [本机 MCP 服务](../guide/desktop-host-mcp.md) |
 | 便携软件搜不到，或者项目搬家后图标失效怎么办？ | [日常使用和排查实例](workflows.md) |
-
-正在试用开发预览功能？另见 [Lua 脚本](../guide/lua-scripts.md)和[本机 MCP 服务](../guide/desktop-host-mcp.md)。
 
 [用户手册](../README.md) · [功能索引](../features.md) · [项目首页](../../README.md)

@@ -1,8 +1,8 @@
-# 桌面宿主 MCP（开发预览）
+<a name="桌面宿主-mcp开发预览"></a>
 
-想让电脑上的 AI 客户端查看和调用 MioKit 提供的工具，可以通过 MCP 把两者连起来。下面只检查客户端能不能列出工具，再试着断开连接。只想自己运行 [Lua 脚本](lua-scripts.md)，可以让这项服务保持关闭。
+# 用 MCP 连接本机 AI 客户端
 
-> 先看 **设置中心 → AI 设置** 里有没有「启用 MCP 服务」。这是 [1.3 系列的预览功能](https://github.com/tiny-isle/MioKit.CodeAgent/blob/main/skills/miokit-plugin-core/references/sdk-api-index.md#新增能力版本)，最低可用版本和 Microsoft Store 版是否提供尚未确认。安装插件开发工具 CodeAgent 不会增加这个开关。
+通过 MCP 连接后，电脑上的 AI 客户端就能查看和调用 MioKit 提供的工具。下面先连接并查看工具列表，再关闭服务，确认客户端无法重新连接。只想自己运行 [Lua 脚本](lua-scripts.md)，可以让这项服务保持关闭。
 
 ## 在 MioKit 启用本机服务
 

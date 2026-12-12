@@ -72,7 +72,8 @@ MioKit 把可反复使用的一项内容叫作「节点」，例如一个保存�
 
 ## 脚本和 AI 连接
 
-如果本机有相应的开发预览选项，可以[写一段 Lua 脚本，从搜索框运行](guide/lua-scripts.md)，或[用 MCP 让本机 AI 客户端查看可用工具](guide/desktop-host-mcp.md)。
+- [Lua 脚本](guide/lua-scripts.md)　把重复操作写成脚本，从搜索框、快捷键或鼠标手势运行。
+- [本机 MCP 服务](guide/desktop-host-mcp.md)　让同一台电脑上的 AI 客户端查看和调用 MioKit 提供的工具。
 
 ## 相关文档
 
