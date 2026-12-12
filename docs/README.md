@@ -2,67 +2,59 @@
 
 ## 第一次使用，从这里开始
 
-先用 MioKit 打开记事本，再加一个自己的文件夹，试着从搜索结果里复制它的路径。整个练习只用搜索框和 Windows 自带的程序。
+还没见到搜索框？先[安装 MioKit，完成首次设置](user-guide.md#安装)。已经在任务栏右下角看到 MioKit 图标，就可以开始了。
 
-**[第一次搜索：打开记事本](guide/search.md#第一次搜索打开记事本)**
+1. [打开记事本](guide/search.md#第一次搜索打开记事本)。按 `Alt + Space`，输入「记事本」，按回车。
+2. [加一个自己的文件夹](guide/search.md#找到同一个文件夹)。给它起名「示例工作区」，以后搜这个名字就能打开。
+3. [复制文件夹路径](guide/search.md#复制文件夹的路径)。把地址粘贴到刚才打开的记事本里，看看是不是你选的文件夹。
 
-刚装好 MioKit，先[完成首次启动](user-guide.md#首次启动)。按快捷键没反应，可以[核对搜索框的呼出按键](guide/search.md#呼出选择和返回)。
+这三步都不需要插件。按键没反应时，先[检查搜索框的快捷键](guide/search.md#呼出选择和返回)。
 
-找到文件夹后，如果只想让它出现在空搜索框里，试试[固定到搜索首页](guide/actions.md#把常用节点固定到首页或设快捷键)。想把它和同一项目的应用、文档归到一起，去[启动窗建一个分类](guide/launcher.md#把刚找到的文件夹放进启动窗)。
+<a name="按需要查阅"></a><a name="面向用户"></a>
 
-## 按需要查阅
+## 功能使用教程
 
-### 面向用户
+| 我想做什么 | 跟着做 |
+| --- | --- |
+| 少打几个字就找到文件夹 | [用拼音或别名搜索](guide/search.md#用拼音或别名找回这个文件夹) · [固定到首页或设快捷键](guide/actions.md#把常用节点固定到首页或设快捷键) |
+| 整理一个项目的应用和资料 | [放在同一页，自己点选](guide/launcher.md#把刚找到的文件夹放进启动窗) · [一次打开好几项](guide/quick-launch.md#创建启动组合) |
+| 把文件或已有的工具放进面板 | [从资源管理器拖文件](guide/drag-and-drop.md#从资源管理器拖入本地内容) · [从节点面板拖已有项目](guide/drag-and-drop.md#用节点面板便捷拖拽) |
+| 在鼠标旁打开常用工具 | [中键打开主面板](guide/main-panel.md#第一次配置) · [在轮盘上挑方向](guide/radial-menu.md#第一次配置) · [画手势](guide/mouse-gestures.md#第一次配置) |
+| 用插件省去重复操作 | [在搜索框算数](guide/plugins.md#安装表达式计算) · [输入常用回复](guide/plugin-workflows.md#快速输入把一句话送进空白编辑器) · [把待办放在桌面上](guide/plugin-workflows.md#待办清单把一个任务组留在桌面) |
+| 改外观或一屏显示的内容 | [明暗、主题色和毛玻璃](guide/appearance.md) · [主面板格子](guide/main-panel.md#调整布局与呼出行为) · [轮盘圈数](guide/radial-menu.md#圈层和布局) |
 
-- [功能介绍](features.md)：了解 MioKit 的能力和适用场景。
-- [详细功能资料](product/README.md)：查某个功能支持什么、设置项有什么作用。
-- [用户指南](user-guide.md)：安装、快速开始和常见问题的入口。
-
-### 功能使用教程
-
-**搜索与启动。** 从[第一次搜索](guide/search.md#第一次搜索打开记事本)开始。要取地址，试[复制路径](guide/search.md#复制文件夹的路径)；要一起打开文档和目录，建一个[启动组合](guide/quick-launch.md#创建启动组合)。喜欢把资料摆在一起、用哪项点哪项，就[建一个启动窗分类](guide/launcher.md#把刚找到的文件夹放进启动窗)。
-
-**键盘和鼠标。** 只有一项天天用，可以[给它配一个快捷键](guide/actions.md#把常用节点固定到首页或设快捷键)。用鼠标时，想看文字再点，选[主面板](guide/main-panel.md#第一次配置)；想在指针旁挑方向，选[轮盘](guide/radial-menu.md#第一次配置)；能记住轨迹，再试[手势](guide/mouse-gestures.md#第一次配置)。已有入口可用[节点面板拖入](guide/drag-and-drop.md#用节点面板便捷拖拽)。
-
-**自动化与 AI。** 托盘里有「脚本设置」时，可以[写一段 Lua 并从搜索运行](guide/lua-scripts.md)。需要同一台电脑上的客户端连接 MioKit，先[核对 MCP 服务和可用工具](guide/desktop-host-mcp.md)。
-
-**插件与结果操作。** [安装表达式计算](guide/plugins.md#安装表达式计算)后试算一道题；要看插件如何给搜索结果添加操作，试着[把一个待办任务组放在桌面](guide/plugin-workflows.md#待办清单把一个任务组留在桌面)。
-
-**外观与布局。** 想改窗口明暗、色板或背景模糊，去[外观设置](guide/appearance.md)。想改变一屏容纳的操作数量，去[主面板布局](guide/main-panel.md#调整布局与呼出行为)或[轮盘圈层](guide/radial-menu.md#圈层和布局)。
-
-想看几种入口怎么搭配，可以按[使用场景](guide/workflows.md)选一个例子。
+想看几个功能怎么搭配？[跟着两段动图打开项目和会议议程](guide/workflows.md#开会前打开项目和议程)，或[挑一个自己的日常场景](guide/workflows.md)。
 
 ### 开发预览
 
-仅当你的 MioKit 已显示对应入口时继续。最低支持补丁和 Microsoft Store 当前可用性尚未确认；安装 CodeAgent 不会提供这些桌面功能。没有入口时，请继续查阅上方的[功能使用教程](#功能使用教程)。
+先看本机有没有下面的选项。不同版本的可用功能可能不同。
 
-- [Lua 脚本（开发预览）](guide/lua-scripts.md) · 在 **脚本设置** 练习运行脚本、引用脚本库与读取共享变量。
-- [桌面宿主 MCP（开发预览）](guide/desktop-host-mcp.md) · 从 **AI 设置** 启用本机服务、检查工具发现并关闭。
+- 右键托盘图标，能看到 **脚本设置**，就可以[用 Lua 脚本弹出一条通知](guide/lua-scripts.md#新建并保存脚本)。
+- **基础设置 → AI 设置** 中有 **启用 MCP 服务**，可以[连接同一台电脑上的 AI 客户端，查看工具列表](guide/desktop-host-mcp.md)。
 
-### 遇到问题时
+## 遇到问题时
 
-| 问题 | 先查看 |
+| 我遇到的情况 | 先查这里 |
 | --- | --- |
-| 快捷键没反应、插件安装失败、搜不到内容 | [用户指南：常见问题](user-guide.md#常见问题) |
-| 搜索结果按 Alt 没反应 | [检查当前搜索画面](guide/search.md#单按-alt-没反应时先看当前画面) |
-| 不清楚全局、通用和应用专属的区别 | [节点与动作配置](guide/actions.md#全局通用与应用专属) |
-| 修改后没生效、不知道是否需要保存 | [保存与撤销说明](guide/actions.md#哪些操作需要保存) |
-| 文件或节点拖不进去 | [拖拽排查步骤](guide/drag-and-drop.md#拖不进去时) |
-| 启动参数、组合或扫描结果不符合预期 | [快速启动](guide/quick-launch.md) |
-| 插件已安装，找不到搜索结果或节点 | [检查插件提供的入口](guide/plugins.md#为什么搜索和节点面板不一样) |
-| 打开毛玻璃后仍是普通背景 | [毛玻璃排查](guide/appearance.md#开了仍是普通背景怎么办) |
+| 快捷键没反应，或搜不到应用、文件 | [常见问题](user-guide.md#常见问题) |
+| 按 `Alt` 没有弹出操作菜单 | [看右下角有没有提示](guide/search.md#单按-alt-没反应时先看当前画面) |
+| 不知道该选全局、通用还是某个软件 | [各自影响哪些位置](guide/actions.md#全局通用与应用专属) |
+| 改完设置没生效 | [哪些地方需要手动保存](guide/actions.md#哪些操作需要保存) |
+| 拖进去没反应 | [看拖的是什么、放在哪里](guide/drag-and-drop.md#拖不进去时) |
+| 文件搬家了，原来的图标打不开 | [改一次路径，保留其他地方的图标](product/workflows.md#场景九文件搬家后修正入口) |
+| 装好插件却找不到它 | [检查插件提供了哪些用法](guide/plugins.md#为什么搜索和节点面板不一样) |
+| 开了毛玻璃，背景没变化 | [检查系统与窗口支持情况](guide/appearance.md#开了仍是普通背景怎么办) |
 
-反馈问题时，请说明 MioKit 版本、操作入口、触发按钮、当前应用和复现步骤。相关模板与说明见[贡献指南](contributing.md)。
+知道功能叫什么，可以查[功能索引](features.md)。想了解某个设置具体影响哪里，查[功能详解](product/README.md)。安装、更新和卸载见[用户指南](user-guide.md)。
 
-### 反馈与文档贡献
+## 反馈与文档贡献
 
-- [问题反馈](https://github.com/tiny-isle/MioKit/issues/new?template=bug_report.md)
-- [功能建议](https://github.com/tiny-isle/MioKit/issues/new?template=feature_request.md)
-- [贡献指南](contributing.md)
-- [开源致谢](acknowledgements.md)
+[报告问题](https://github.com/tiny-isle/MioKit/issues/new?template=bug_report.md)时，请写明 MioKit 版本、当时使用的软件、按了什么和看到的结果。截图前请遮住私人信息。
+
+[提出建议](https://github.com/tiny-isle/MioKit/issues/new?template=feature_request.md) · [贡献指南](contributing.md) · [开源致谢](acknowledgements.md)
 
 ## 阅读与版本说明
 
-用户教程按当前产品界面整理；安装版本较旧时，部分入口或选项可能尚未提供，请结合版本更新情况查看。教程中的具体节点名称以本机已启用的功能和插件为准。
+教程里的文件名、分类和已固定的图标都是示例。部分截图取自 Windows 开发版，旧版按钮名称可能不同。可在设置中心的 **关于** 查看自己的版本。
 
-返回：[项目首页](../README.md)
+[返回项目首页](../README.md)
